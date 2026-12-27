@@ -14,6 +14,11 @@
 [submodule "kantime"]
 	path = kantime
 	url = https://github.com/frankiethull/kantime
+[submodule "kogumo"]
+	path = kogumo
+	url = https://github.com/frankiethull/kogumo
+	branch = main
+	subdir = r
 [submodule "kuzco"]
 	path = kuzco
 	url = https://github.com/frankiethull/kuzco
